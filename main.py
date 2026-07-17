@@ -27,7 +27,7 @@ st.set_page_config(
     page_title="Payaman Blueprint",
     page_icon="💰",
     layout="wide",
-    initial_sidebar_state="expanded",
+    initial_sidebar_state="auto",  # collapses on narrow/mobile screens, expanded on desktop
 )
 
 utils.ensure_data_dir()
